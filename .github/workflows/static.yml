@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zion Bot é um bot completo para servidores Discord, com perfil, diversão e moderação." />
+  <title>Zion Bot - Seu bot completo para Discord</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0f1117;
+      color: white;
+    }
+
+    header {
+      background: url('background.png') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      z-index: 0;
+    }
+
+    header .content {
+      position: relative;
+      z-index: 1;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    .cta-button {
+      margin-top: 30px;
+      padding: 15px 35px;
+      background-color: #5865F2;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .cta-button:hover {
+      background-color: #4752c4;
+      transform: scale(1.05);
+    }
+
+    .btn.support {
+      display: block;
+      text-align: center;
+      margin: 30px auto;
+      padding: 12px 30px;
+      width: max-content;
+      background-color: #5865F2;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn.support:hover {
+      background-color: #4752c4;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      text-align: center;
+      color: #ccc;
+      margin-bottom: 40px;
+    }
+
+    .commands {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .command-box {
+      background-color: #1c1f26;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 0 10px #00000050;
+      text-align: left;
+    }
+
+    .command-box h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .command-box p {
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #0b0d13;
+      color: #888;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      color: #888;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      .command-box { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="content">
+      <h1>🤖 Zion Bot</h1>
+      <p>Moderação, perfil, diversão e muito mais no seu Discord.</p>
+      <a
+        class="cta-button"
+        href="https://discord.com/oauth2/authorize?client_id=1402469279282106511&permissions=8&integration_type=0&scope=bot"
+        target="_blank"
+        >➕ Adicionar ao Discord</a
+      >
+    </div>
+  </header>
+
+  <a class="btn support" href="https://discord.gg/vAsMy8n2kq" target="_blank"
+    >💬 Servidor de Suporte</a
+  >
+
+  <section id="sobre">
+    <h2>✨ Sobre o Zion</h2>
+    <p>
+      O Zion é um bot brasileiro para Discord com tudo que você precisa:
+      moderação, comandos engraçados, perfis, além de diversão garantida!
+    </p>
+  </section>
+
+  <section id="comandos">
+    <h2>⚙️ Comandos Populares</h2>
+    <div class="commands">
+      <div class="command-box">
+        <h3>/abraçar</h3>
+        <p>Abraça outro membro com um GIF fofo 🥰</p>
+      </div>
+      <div class="command-box">
+        <h3>/perfil</h3>
+        <p>Mostra seu perfil, avatar</p>
+      </div>
+      <div class="command-box">
+        <h3>/trabalhar</h3>
+        <p>Em Progresso</p>
+      </div>
+      <div class="command-box">
+        <h3>/ban</h3>
+        <p>Ban um membro do servidor. Apenas para admins.</p>
+      </div>
+      <div class="command-box">
+        <h3>progresso</h3>
+        <p>Comandos de dinheiro ainda estão sendo criados.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="social-icons">
+      <a href="https://discord.gg/seulink" target="_blank"
+        ><i class="fab fa-discord"></i
+      ></a>
+      <a href="https://instagram.com/seuusuario" target="_blank"
+        ><i class="fab fa-instagram"></i
+      ></a>
+    </div>
+    <p>© 2025 Zion Bot • Desenvolvido Para Sua Equipe Do discord</p>
+  </footer>
+
+</body>
+</html>
